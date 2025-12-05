@@ -1,0 +1,12 @@
+# Ignore Terraform state & lock files
+*.tfstate
+*.tfstate.*
+
+# Ignore Terraform working directory (in ANY folder)
+.terraform/
+**/.terraform/
+
+# Ignore tfvars files everywhere
+*.tfvars
+**/*.tfvars
+*.terraform.lock.hcl

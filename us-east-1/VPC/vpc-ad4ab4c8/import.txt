@@ -1,0 +1,11 @@
+1. terraform import 'module.vpc.aws_vpc.this' vpc-ad4ab4c8
+2. terraform import 'module.vpc.aws_internet_gateway.this[0]' igw-37b35e52
+3. terraform import 'module.vpc.aws_route_table.public[0]' rtb-b237c5d7  ----> Public RT
+4. terraform import 'module.vpc.aws_route_table.main' rtb-b337c5d6 -----> Main RT s
+
+5. terraform import \
+  'module.vpc.aws_route_table_association.public_assoc["public1"]' \
+  subnet-fb2210bd/rtb-b237c5d7
+
+6.  terraform import 'module.vpc.aws_route_table_association.public_assoc["public2"]' subnet-e26230ca/rtb-b237c5d7
+7.  terraform import 'module.vpc.aws_route.public_internet_route[0]' rtb-b237c5d7_0.0.0.0/0
